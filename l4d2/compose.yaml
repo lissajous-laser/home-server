@@ -4,18 +4,18 @@ services:
     container_name: l4d2
     restart: unless-stopped
     ports:
-     - "0.0.0.0:27015:27015/tcp"
-     - "0.0.0.0:27015:27015/udp"
+      - "0.0.0.0:27015:27015/tcp"
+      - "0.0.0.0:27015:27015/udp"
     environment:
-     HOSTNAME: Expert+
-     REGION: 5
-     PORT: 27015
-     DEFAULT_MAP: c1m1_hotel
-     GAME_TYPES: coop,realism
-     DEFAULT_MODE: coop
-     # DEFAULT_MAP=c1m4_atrium
-     # GAME_TYPES=survival
-     # DEFAULT_MODE=survival
+      HOSTNAME: Expert+
+      REGION: 5
+      PORT: 27015
+      DEFAULT_MAP: c1m1_hotel
+      GAME_TYPES: coop,realism
+      DEFAULT_MODE: coop
+      # DEFAULT_MAP=c1m4_atrium
+      # GAME_TYPES=survival
+      # DEFAULT_MODE=survival
     env_file:
       - path: .env
     volumes:

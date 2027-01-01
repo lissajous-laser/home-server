@@ -17,7 +17,7 @@ services:
       PUID: 1000
       PGID: 1000
       TZ: Australia/Melbourne
-      BASE_URL: https://recipes.home.arpa
+      BASE_URL: https://recipe.home.arpa
 
 volumes:
   mealie-data:

@@ -11,4 +11,5 @@ DNS.2 = home.arpa
 DNS.3000 = dns.home.arpa
 DNS.3001 = speedtest.home.arpa
 DNS.3002 = share.home.arpa
-
+DNS.3003 = recipe.home.arpa
+DNS.3004 = password.home.arpa
