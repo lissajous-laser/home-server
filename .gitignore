@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.key
+*.crt
+*.csr
+
+*/*/
+
+!/nginx/
+!/nginx/html/
+/nginx/html/files/
+!/nginx/ssl/
+/nginx/ssl/*
+!/nginx/ssl/nginx.cnf

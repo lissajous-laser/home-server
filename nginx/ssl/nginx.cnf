@@ -1,0 +1,14 @@
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid
+basicConstraints = critical, CA:false
+keyUsage = critical, digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = *.home.arpa
+DNS.2 = home.arpa
+DNS.3000 = dns.home.arpa
+DNS.3001 = speedtest.home.arpa
+DNS.3002 = share.home.arpa
+
